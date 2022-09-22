@@ -1,4 +1,4 @@
-# TRAVELERSTEAM 설명
+# TRAVELERSTEAM 
 
 ## 소개
 고투게더 서비스 플랫폼 리뉴얼
